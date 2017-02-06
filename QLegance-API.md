@@ -21,12 +21,14 @@ Welcome to the QLegance wiki!
 **QL.initializer([server])**
   The initializer method must be run for your QLegance appication to work properly. The method will take care of prepopulation as well as the building of your custom graphql query methods. 
 
-server(optional) - A string represented the grahphql server to which you intend to send queries.
+server(optional) - A string representing the grahphql server to which you intend to send queries.
 
     QL.initializer("http://localhost:3000/graphql");
 
 **QL.setServer([server])**
   setServer should be used as an alternative to providing your server through html or to set the server before the initializer.
+
+server(optional) - A string representing the grahphql server to which you intend to send queries.
     
     const server = "http://localhost:3000/graphql";
     QL.setServer(server); 
