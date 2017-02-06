@@ -12,7 +12,7 @@ Welcome to the QLegance wiki!
       </div>
     </body>
 
-  Using QLegance this way will replicate the givin HTML template for the number of entries in the user type that is returned. 
+  Using QLegance this way will replicate the given HTML template for the number of entries in the user type that is returned. 
 
 **QL.initializer([server])**
 
