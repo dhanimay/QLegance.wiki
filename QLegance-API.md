@@ -14,6 +14,10 @@ Welcome to the QLegance wiki!
 
   Using QLegance this way will replicate the given HTML template for the number of entries in the user type that is returned. 
 
+
+
+#QLegance Methods
+
 **QL.initializer([server])**
 
 arguments:
