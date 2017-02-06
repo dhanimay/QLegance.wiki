@@ -5,11 +5,14 @@ Welcome to the QLegance wiki!
   QLegance comes prepacked with some nifty prepopulating features. Directly in your HTML you can assign your graphql server(best practice is the body tag) as well as types and their fields you would like to render. To output a list of a type the attribute "ql-list" should be set on an element. To output a single entry of a type the attribute "ql-type" should be set on the element. In both instances call the appropriate graphql method separated by a pipe("|") to make the query.
 
     <body ql-server="http://localhost:3000/graphql">
+      <h1>Example of User Output</h1>
       <div ql-list="user | getUsers()">
          <span ql-field="name"></span>
          <span ql-field="email"></span>
       </div>
     </body>
+
+  Using QLegance this way will replicate the givin HTML template for the number of entries in the user type that is returned. 
 
 **QL.initializer([server])**
 
