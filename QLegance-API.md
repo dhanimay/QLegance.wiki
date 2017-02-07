@@ -12,7 +12,7 @@ Welcome to the QLegance wiki!
       </div>
     </body>
 
-  Using QLegance this way will replicate the given HTML template for the number of entries in the user type that is returned. 
+  Using QLegance this way, the interior elements of either ql-list or ql-type will be used as an HTML template for the number of entries in the user type that is returned. 
 
 
 
@@ -20,7 +20,7 @@ Welcome to the QLegance wiki!
 
 **QL.initializer( [server] )**
 
-server(optional) - A string representing the grahphql server to which you intend to send queries.
+server(string) - The graphql server to which you intend to send queries.
 
   The initializer method must be run for your QLegance appication to work properly. The method will take care of prepopulation as well as the building of your custom graphql query methods. 
 
@@ -28,7 +28,7 @@ server(optional) - A string representing the grahphql server to which you intend
 
 **QL.setServer( [server] )**
 
-server(optional) - A string representing the grahphql server to which you intend to send queries.
+server(string) - The graphql server to which you intend to send queries.
 
   setServer should be used as an alternative to providing your server through html or to set the server before the initializer.
     
@@ -42,7 +42,7 @@ server(optional) - A string representing the grahphql server to which you intend
 
 **QL( selector )**
 
-selector - A string representing a valid css selector.
+selector(string) - A valid css selector, or HTML element.
 
 The QL selector function returns a wrapper object with methods that will target your unique graphql schema.
     
@@ -57,3 +57,11 @@ The QL selector function returns a wrapper object with methods that will target 
 The wrapper object comes with two methods designed to communicate with your graphql server: query, and mutate. These methods accept three arguments and return a promise.
 
 **QL( selector ).query( method, [args], returnValues)**
+and
+**QL( selector ).mutate( method, [args], returnValues)**
+
+method(string) - A graphql field method that is defined on your backend.
+
+args(object) - A set of key value pairs that will be used as arguments in your query.
+
+returnValues(array) - An array of strings representing the data fields you would like returned. 
