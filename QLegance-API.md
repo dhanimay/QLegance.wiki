@@ -18,7 +18,7 @@ Welcome to the QLegance wiki!
 
 #QLegance Methods
 
-**QL.initializer([server])**
+**QL.initializer( [server] )**
 
 server(optional) - A string representing the grahphql server to which you intend to send queries.
 
@@ -26,7 +26,7 @@ server(optional) - A string representing the grahphql server to which you intend
 
     QL.initializer("http://localhost:3000/graphql");
 
-**QL.setServer([server])**
+**QL.setServer( [server] )**
 
 server(optional) - A string representing the grahphql server to which you intend to send queries.
 
@@ -40,7 +40,7 @@ server(optional) - A string representing the grahphql server to which you intend
 
     let myServer = QL.getServer(); 
 
-**QL([selector])**
+**QL( [selector] )**
 
 selector - A string representing a valid css selector.
 
