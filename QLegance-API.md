@@ -40,7 +40,7 @@ server(optional) - A string representing the grahphql server to which you intend
 
     let myServer = QL.getServer(); 
 
-**QL( [selector] )**
+**QL( selector )**
 
 selector - A string representing a valid css selector.
 
@@ -55,3 +55,5 @@ The QL selector function returns a wrapper object with methods that will target 
         )};
     
 The wrapper object comes with two methods designed to communicate with your graphql server: query, and mutate. These methods accept three arguments and return a promise.
+
+**QL( selector ).query( method, [args], returnValues)**
