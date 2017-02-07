@@ -19,16 +19,18 @@ Welcome to the QLegance wiki!
 #QLegance Methods
 
 **QL.initializer([server])**
-  The initializer method must be run for your QLegance appication to work properly. The method will take care of prepopulation as well as the building of your custom graphql query methods. 
 
 server(optional) - A string representing the grahphql server to which you intend to send queries.
+
+  The initializer method must be run for your QLegance appication to work properly. The method will take care of prepopulation as well as the building of your custom graphql query methods. 
 
     QL.initializer("http://localhost:3000/graphql");
 
 **QL.setServer([server])**
-  setServer should be used as an alternative to providing your server through html or to set the server before the initializer.
 
 server(optional) - A string representing the grahphql server to which you intend to send queries.
+
+  setServer should be used as an alternative to providing your server through html or to set the server before the initializer.
     
     const server = "http://localhost:3000/graphql";
     QL.setServer(server); 
@@ -38,3 +40,18 @@ server(optional) - A string representing the grahphql server to which you intend
 
     let myServer = QL.getServer(); 
 
+**QL([selector])**
+
+selector - A string representing a valid css selector.
+
+The QL selector function returns a wrapper object with methods that will target your unique graphql schema.
+    
+    let ageInput = querySelector('#ageInput');
+
+    let users = QL('#usersDisplay');
+    users.query('getUsersByAge', {age: ageInput.value}, ['name', 'age', 'email'])
+       .then((result) => { 
+          console.log(result);
+        )};
+    
+The wrapper object comes with two methods designed to communicate with your graphql server: query, and mutate. These methods accept three arguments and return a promise.
