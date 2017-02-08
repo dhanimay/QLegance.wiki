@@ -68,7 +68,7 @@ returnValues(array) - An array of strings representing the data fields you would
 
 **QL.mutate( query )** <br/>
 &<br/>
-**QL.query( query )
+**QL.query( query )**
 
 query(string) - A valid graphql query string.
 
