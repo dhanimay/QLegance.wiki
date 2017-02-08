@@ -65,3 +65,20 @@ method(string) - A graphql field method that is defined on your backend.
 args(object) - A set of key value pairs that will be used as arguments in your query.
 
 returnValues(array) - An array of strings representing the data fields you would like returned. 
+
+**QL.mutate( query )** <br/>
+&<br/>
+**QL.query( query )
+
+query(string) - A valid graphql query string.
+
+The query and mutate method are used in cases where you may need to make a raw graphql query. Both methods return a promise. 
+
+    QL.query( `
+       {
+         getUserByName(username: "Judy"){
+           name
+           age
+           email
+         }
+       }`;
