@@ -86,7 +86,7 @@ The query and mutate method are used in cases where you may need to make a raw g
 
 #Your Custom Elements
 
-**QL./your method/([args], returnValues);
+**QL./your method/([args], returnValues)**
 
 your method(string) - Just call the field method from your graphql server directly on the QL object.
 
