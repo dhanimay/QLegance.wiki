@@ -82,3 +82,20 @@ The query and mutate method are used in cases where you may need to make a raw g
            email
          }
        }`;
+     //returns a promise
+
+#Your Custom Elements
+
+**QL./your method/([args], returnValues);
+
+your method(string) - Just call the field method from your graphql server directly on the QL object.
+
+args(object) - A set of key value pairs that will be used as arguments in your query.
+
+returnValues(array) - An array of strings representing the data fields you would like returned. 
+
+QLegance's support for your project doesn't end with our efficient prebuilt methods. With use of your library the field methods from your graphql schema become methods on the QL object. For instance, your graphql schema supprts the query 'getUserByEmail':
+
+    QL.getUserByEmail({email: "judy_Markle@qlegance.com"}, ['author', 'title', 'date', 'content']);
+    //returns a promise
+     
