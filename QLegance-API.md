@@ -56,8 +56,8 @@ The QL selector function returns a wrapper object with methods that will target 
     
 The wrapper object comes with two methods designed to communicate with your graphql server: query, and mutate. These methods accept three arguments and return a promise.
 
-**QL( selector ).query( method, [args], returnValues)**
-and
+**QL( selector ).query( method, [args], returnValues)**,
+  &
 **QL( selector ).mutate( method, [args], returnValues)**
 
 method(string) - A graphql field method that is defined on your backend.
