@@ -96,6 +96,7 @@ returnValues(array) - An array of strings representing the data fields you would
 
 QLegance's support for your project doesn't end with our efficient prebuilt methods. With use of your library the field methods from your graphql schema become methods on the QL object. For instance, your graphql schema supprts the query 'getUserByEmail':
 
-    QL.getUserByEmail({email: "judy_Markle@qlegance.com"}, ['author', 'title', 'date', 'content']);
+    QL.getUserByEmail({email: "judy_Markle@qlegance.com"},
+       ['author', 'title', 'date', 'content']);
     //returns a promise
      
